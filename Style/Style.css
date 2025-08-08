@@ -1,0 +1,87 @@
+*{
+    direction: ltr;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{    
+background-color:lightblue;
+font-size: x-large;
+font-family: 'Gloria Hallelujah';
+padding: 20px 25px 20px 0px;
+width: 100%;
+border: 1px solid white;
+border-radius: 10px;
+text-align: center;
+}
+nav>a:hover{
+    color: black;
+    border: 1px solid lightblue;
+    padding: 20px;
+    background-color: gray;
+}
+a{
+    text-decoration: none;
+    color: blue;
+    padding: 20px 25px 20px 0px;
+}
+main.Product{
+    padding: 300px;
+    text-align: center;
+    border: 5px solid white;
+    background-color: lightgray;
+    border-radius: 10px;
+    font-family: 'Gloria Hallelujah';
+}
+h2.Header{
+    font-size: xx-large;
+    color:blue;
+    font-family: 'Gloria Hallelujah';
+}
+p.Paragraph{
+    font-size: x-large;
+    color: black;
+    padding: 10px 0;
+    font-family: 'Gloria Hallelujah';
+}
+a.Link{
+    border: 5px solid lightblue;
+    border-radius: 50px;
+    font-size: larger;
+    padding: 15px 15px 15px 15px;
+    width: 100px;
+    display: block;
+    text-align: center;
+    margin: auto 47.5%;
+    font-family: 'Gloria Hallelujah';
+}
+main>a.Link:hover{
+    background-color: lightblue;
+    border: 1px solid black;
+}
+#CopyRight{
+    background-color: lightblue;
+    border: 3px solid white;
+    border-radius: 10px;
+    font-family: 'Gloria Hallelujah';
+    line-height: 50px;
+}
+#Footer{
+display: flex;
+background-color: lightgray;
+border: 5px solid white;
+border-radius: 10px;
+font-family: 'Gloria Hallelujah';
+}
+.footerlink{
+    width: 25%;
+    padding: 15px;
+    font-size: x-large;
+    font-family: 'Gloria Hallelujah';
+}
+.Lines{
+    line-height: 60px;
+}
+footer a:hover{
+color: black;
+}
+
